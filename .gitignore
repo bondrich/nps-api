@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[ocd]
+*.pyo
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+# API Key 및 비밀번호
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
+
+# 기타
+*.log
